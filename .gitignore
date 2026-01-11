@@ -1,0 +1,8 @@
+node_modules
+.DS_Store
+
+# Ignorer tout le dossier folders
+folders/*
+
+# Réautoriser uniquement le placeholder
+!folders/PLACEFOLDERHERE.md
